@@ -2,85 +2,67 @@
 
 **Pharmacognosist | Computational Biology | Bioinformatics | Transcriptomics**
 
-I am a pharmacognosist with a background in pharmaceutical and biological sciences, developing a research focus in computational biology and bioinformatics.
+I am a pharmacognosist building a research focus in computational biology and bioinformatics. I use R-based workflows to explore biological data, with current project experience in bulk and single-cell RNA sequencing.
 
-My work centres on using statistical and computational approaches to investigate biological systems, with particular interests in transcriptomics, gene expression, statistical genomics and biomedical research.
+My research interests include transcriptomics, statistical genomics, gene-expression analysis and the interpretation of high-dimensional biological data. I am particularly interested in combining biological knowledge with quantitative methods to produce reproducible and well-supported research findings.
 
-I am building practical experience in R-based biological data analysis, including bulk RNA-seq and single-cell RNA-seq workflows. My broader goal is to connect experimental life science knowledge with quantitative methods to generate reliable biological insights.
-
-## Research Interests
+## Research interests
 
 - Computational biology and bioinformatics
 - Statistical genomics and transcriptomics
 - Bulk and single-cell RNA sequencing
-- Differential gene expression and functional enrichment
-- Molecular and biomedical data analysis
+- Differential gene-expression analysis
+- Functional enrichment and biological interpretation
 
-## Selected Research Projects
+## Selected projects
 
-### 1. Bulk RNA-seq Analysis
+### Bulk RNA-seq: differential expression and functional analysis
 
-**Differential gene expression in dexamethasone-treated human airway smooth muscle cells**
+Exploratory analysis of dexamethasone-treated and untreated human airway smooth muscle cell samples using Bioconductor. The workflow covers data exploration, differential expression, gene annotation and Gene Ontology enrichment.
 
-An exploratory transcriptomics project using R and Bioconductor to investigate gene expression differences between treated and untreated samples.
+**Tools:** R, DESeq2, Bioconductor, ggplot2
 
-**Methods and tools:** R, DESeq2, Bioconductor, gene annotation, Gene Ontology enrichment and data visualisation.
+[Explore the repository](https://github.com/LuckyEze/rna-seq-exploratory-analysis)
 
-[View repository](https://github.com/LuckyEze/rna-seq-exploratory-analysis)
+### Single-cell RNA-seq: PBMC3K analysis
 
-### 2. Single-cell RNA-seq Analysis
+Exploratory analysis of the 10x Genomics PBMC3K dataset. The workflow covers quality control, normalisation, dimensionality reduction, clustering, marker identification and provisional cell-type annotation.
 
-**Computational characterisation of human peripheral blood mononuclear cells (PBMC3K)**
+**Tools:** R, Seurat, ggplot2
 
-An exploratory single-cell analysis using Seurat to assess cell-level quality, identify transcriptionally distinct clusters and assign provisional cell-type identities using marker-gene evidence.
+[Explore the repository](https://github.com/LuckyEze/single-cell-pbmc-analysis)
 
-**Methods and tools:** R, Seurat, quality control, normalisation, PCA, UMAP, clustering, marker identification and cell-type annotation.
+### Ebola surveillance data analysis
 
-[View repository](https://github.com/LuckyEze/single-cell-pbmc-analysis)
+An R-based project focused on organising and exploring epidemiological surveillance data.
 
-### 3. Epidemiological Data Analysis
+**Tools:** R, data cleaning, exploratory analysis and visualisation
 
-**Ebola surveillance data analysis**
+[Explore the repository](https://github.com/LuckyEze/ebola_analysis)
 
-An R-based project focused on organising and analysing epidemiological surveillance data, including regional case summaries and data-quality checks.
+## Technical toolkit
 
-[View repository](https://github.com/LuckyEze/ebola_analysis)
-
-## Technical Skills
-
-| Area | Tools and methods |
+| Area | Current tools and methods |
 |---|---|
 | Programming | R |
-| Statistical analysis | Exploratory data analysis, differential expression |
 | Transcriptomics | DESeq2, Seurat |
-| Functional analysis | Gene annotation, GO enrichment |
+| Statistical analysis | Exploratory analysis, differential expression |
+| Functional analysis | Gene annotation, Gene Ontology enrichment |
 | Visualisation | ggplot2, PCA, UMAP |
-| Reproducibility | RStudio, Git, GitHub |
+| Reproducible research | RStudio, Git, GitHub |
 
-## Academic Background
+## Academic background
 
-**Field:** Pharmacognosy  
-**Academic foundation:** Pharmaceutical and biological sciences
+**Pharmacognosy**  
+Background in pharmaceutical and biological sciences.
 
-My academic interests lie at the intersection of experimental biology, computational research and statistical inference.
+I am developing further skills in statistical genomics, computational analysis of high-dimensional biological data and reproducible bioinformatics workflows.
 
-## Current Development
+## Research interests and opportunities
 
-I am strengthening my skills in:
+I am interested in PhD research and collaborative opportunities in computational biology, bioinformatics, statistical genomics and transcriptomics, particularly projects that connect biological questions with quantitative analysis.
 
-- Statistical genomics
-- Computational analysis of high-dimensional biological data
-- R programming and reproducible research
-- Bioinformatics workflows
-- Interpretation of transcriptomic data
+## Contact
 
-## Research Opportunities
-
-I am interested in PhD research opportunities and collaborations in computational biology, bioinformatics, statistical genomics and transcriptomics.
-
-I welcome opportunities to contribute to interdisciplinary research combining biological knowledge, quantitative analysis and computational methods.
-
-## Connect
-
-- **GitHub:** [LuckyEze](https://github.com/LuckyEze)
-- **LinkedIn:** [Lucky Eze](https://linkedin.com/in/luckyeze)
+- GitHub: [LuckyEze](https://github.com/LuckyEze)
+- LinkedIn: [Lucky Eze](https://linkedin.com/in/luckyeze)
