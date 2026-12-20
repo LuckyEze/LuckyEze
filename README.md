@@ -1,62 +1,86 @@
 # Lucky Eze
 
-**Pharmacognosist | Bioinformatics | Computational Biology | Research & Data Science**
+**Pharmacognosist | Computational Biology | Bioinformatics | Transcriptomics**
 
-I am a Pharmacognosist with an academic background in pharmaceutical and biological sciences, developing expertise in computational biology, bioinformatics, and quantitative approaches to life science research.
+I am a pharmacognosist with a background in pharmaceutical and biological sciences, developing a research focus in computational biology and bioinformatics.
 
-My research interests focus on integrating biological knowledge with computational and statistical methods to investigate complex biological systems. I am particularly interested in transcriptomics, RNA sequencing (RNA-seq), statistical genomics, and the application of data-driven approaches to biomedical and molecular research.
+My work centres on using statistical and computational approaches to investigate biological systems, with particular interests in transcriptomics, gene expression, statistical genomics and biomedical research.
 
-With a foundation in laboratory-based research and a growing technical background in R programming and computational data analysis, I am building the capacity to bridge experimental biology and computational research.
+I am building practical experience in R-based biological data analysis, including bulk RNA-seq and single-cell RNA-seq workflows. My broader goal is to connect experimental life science knowledge with quantitative methods to generate reliable biological insights.
 
-## RESEARCH INTERESTS
+## Research Interests
 
-- Computational Biology and Bioinformatics
-- Statistical Genomics and Transcriptomics
-- RNA-seq Data Analysis and Gene Expression
-- Molecular Biology and Biological Data Science
-- Pharmacognosy and Natural Products Research
-- Computational Approaches to Biomedical Research
+- Computational biology and bioinformatics
+- Statistical genomics and transcriptomics
+- Bulk and single-cell RNA sequencing
+- Differential gene expression and functional enrichment
+- Molecular and biomedical data analysis
 
-## TECHNICAL EXPERTISE
+## Selected Research Projects
 
-**Programming & Data Analysis**
-- R Programming
-- Exploratory Data Analysis
-- Data Cleaning and Visualization
-- Reproducible Research Workflows
+### 1. Bulk RNA-seq Analysis
 
-**Research & Computational Tools**
-- RStudio
-- Git and GitHub
-- RNA-seq Exploratory Analysis
+**Differential gene expression in dexamethasone-treated human airway smooth muscle cells**
 
-## SELECTED RESEARCH PROJECTS
+An exploratory transcriptomics project using R and Bioconductor to investigate gene expression differences between treated and untreated samples.
 
-### 1. RNA-seq Exploratory Analysis
+**Methods and tools:** R, DESeq2, Bioconductor, gene annotation, Gene Ontology enrichment and data visualisation.
 
-An applied computational biology project exploring RNA sequencing data through R programming and exploratory data analysis.
+[View repository](https://github.com/LuckyEze/rna-seq-exploratory-analysis)
 
-The project demonstrates my developing capabilities in biological data handling, analytical workflows, data visualization, and reproducible computational research.
+### 2. Single-cell RNA-seq Analysis
 
-**Repository:** [RNA-seq Exploratory Analysis](https://github.com/LuckyEze/rna-seq-exploratory-analysis)
+**Computational characterisation of human peripheral blood mononuclear cells (PBMC3K)**
 
-## CURRENT RESEARCH DEVELOPMENT
+An exploratory single-cell analysis using Seurat to assess cell-level quality, identify transcriptionally distinct clusters and assign provisional cell-type identities using marker-gene evidence.
 
-- Statistical approaches to genomic data analysis
-- Computational genomics and transcriptomics
-- Advanced R programming for biological applications
-- Bioinformatics pipelines and reproducible analysis
-- Quantitative methods for biological research
+**Methods and tools:** R, Seurat, quality control, normalisation, PCA, UMAP, clustering, marker identification and cell-type annotation.
 
-## ACADEMIC BACKGROUND
+[View repository](https://github.com/LuckyEze/single-cell-pbmc-analysis)
+
+### 3. Epidemiological Data Analysis
+
+**Ebola surveillance data analysis**
+
+An R-based project focused on organising and analysing epidemiological surveillance data, including regional case summaries and data-quality checks.
+
+[View repository](https://github.com/LuckyEze/ebola_analysis)
+
+## Technical Skills
+
+| Area | Tools and methods |
+|---|---|
+| Programming | R |
+| Statistical analysis | Exploratory data analysis, differential expression |
+| Transcriptomics | DESeq2, Seurat |
+| Functional analysis | Gene annotation, GO enrichment |
+| Visualisation | ggplot2, PCA, UMAP |
+| Reproducibility | RStudio, Git, GitHub |
+
+## Academic Background
 
 **Field:** Pharmacognosy  
-**Research Orientation:** Computational Biology, Bioinformatics and Biomedical Research
+**Academic foundation:** Pharmaceutical and biological sciences
 
-I am particularly interested in interdisciplinary research that combines experimental life sciences, computational methods, and statistical inference to address challenging questions in biology and health sciences.
+My academic interests lie at the intersection of experimental biology, computational research and statistical inference.
 
-## PROFESSIONAL OBJECTIVES
+## Current Development
 
-Interested in doctoral research opportunities, interdisciplinary collaborations, computational biology research, and scientific partnerships.
+I am strengthening my skills in:
 
-**Let's connect and advance data-driven biological research.**
+- Statistical genomics
+- Computational analysis of high-dimensional biological data
+- R programming and reproducible research
+- Bioinformatics workflows
+- Interpretation of transcriptomic data
+
+## Research Opportunities
+
+I am interested in PhD research opportunities and collaborations in computational biology, bioinformatics, statistical genomics and transcriptomics.
+
+I welcome opportunities to contribute to interdisciplinary research combining biological knowledge, quantitative analysis and computational methods.
+
+## Connect
+
+- **GitHub:** [LuckyEze](https://github.com/LuckyEze)
+- **LinkedIn:** [Lucky Eze](https://linkedin.com/in/luckyeze)
